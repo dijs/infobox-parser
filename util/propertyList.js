@@ -1,8 +1,8 @@
 import getValue from './getValue';
 import camelCase from 'camelcase';
 
-const keyValueGlobalPattern = /\|\s*([-'\u0400-\u04FF\w\s]+)\s*=\s*([^|]+)?/g;
-const keyValuePattern = /\|\s*([-'\u0400-\u04FF\w\s]+)\s*=\s*([^|]+)?/;
+const keyValueGlobalPattern = /\|\s*([-'\u00C0-\u024F\u0370-\u04FF\w\s]+)\s*=\s*([^|]+)?/g;
+const keyValuePattern = /\|\s*([-'\u00C0-\u024F\u0370-\u04FF\w\s]+)\s*=\s*([^|]+)?/;
 
 export default function findPropertyList(source) {
   const keyValuePairs = source.match(keyValueGlobalPattern);
